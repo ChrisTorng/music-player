@@ -1,5 +1,9 @@
 # Universal Music Player
 
+![Project preview](docs/project-preview.webp)
+
+Actual player interface using generated silent audio/video fixtures.
+
 A TypeScript browser-based player for organizing multiple media sources for one musical piece. Supports selecting a piece and tab through URL parameters; the interface includes two video positions, audio groups/tracks and score display. Advanced YouTube, audio routing and synchronization features are experimental; see [PLAN.md](PLAN.md).
 
 ## Run locally
